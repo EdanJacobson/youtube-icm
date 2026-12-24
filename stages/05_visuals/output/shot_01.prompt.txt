@@ -1,0 +1,6 @@
+SHOT: shot_01
+DURATION: 12s
+MOTION: zoom_in
+
+PROMPT:
+cute 2D storybook cartoon red fox cub named Pip, bright orange fur, cream chest, small teal knit scarf, round brown eyes, warm smile, wearing no hat, and cute 2D storybook cartoon little barn owl named Bramble, soft cream and warm tan feathers, tiny round wooden glasses, mossy green bow tie, gentle expression, both reaching playfully toward a sparkling golden berry tart on a mossy stump, wide surprised eyes, sunlit forest clearing, whimsical 2D children's picture-book illustration, soft gouache and colored-pencil texture, rounded friendly shapes, warm expressive lighting, clean composition, 16:9 widescreen

@@ -1,0 +1,146 @@
+[
+  {
+    "id": "shot_01",
+    "duration_sec": 12,
+    "motion": "zoom_in",
+    "characters": ["Pip", "Bramble"],
+    "narration_ref": "HOOK: One warm berry tart. Two hungry friends.",
+    "sfx": ["playful pop"],
+    "prompt": "cute 2D storybook cartoon red fox cub named Pip, bright orange fur, cream chest, small teal knit scarf, round brown eyes, warm smile, wearing no hat, and cute 2D storybook cartoon little barn owl named Bramble, soft cream and warm tan feathers, tiny round wooden glasses, mossy green bow tie, gentle expression, both reaching playfully toward a sparkling golden berry tart on a mossy stump, wide surprised eyes, sunlit forest clearing, whimsical 2D children's picture-book illustration, soft gouache and colored-pencil texture, rounded friendly shapes, warm expressive lighting, clean composition, 16:9 widescreen"
+  },
+  {
+    "id": "shot_02",
+    "duration_sec": 15,
+    "motion": "pan_right",
+    "characters": ["Pip", "Bramble"],
+    "narration_ref": "It was sunny picnic day in Whispering Maple Woods.",
+    "sfx": [],
+    "prompt": "wide establishing shot of Whispering Maple Woods sunny picnic clearing with mossy stump, sparkling pebble creek, honey tea pot, cozy treehouse library in distance, cute 2D storybook cartoon red fox cub named Pip, bright orange fur, cream chest, small teal knit scarf, round brown eyes, warm smile, wearing no hat, and cute 2D storybook cartoon little barn owl named Bramble, soft cream and warm tan feathers, tiny round wooden glasses, mossy green bow tie, gentle expression, whimsical 2D children's picture-book illustration, soft gouache and colored-pencil texture, rounded friendly shapes, warm expressive lighting, clean composition, 16:9 widescreen"
+  },
+  {
+    "id": "shot_03",
+    "duration_sec": 14,
+    "motion": "zoom_in",
+    "characters": [],
+    "narration_ref": "Now, sitting shiny and warm right in the middle of the mossy stump, was the very last tart.",
+    "sfx": [],
+    "prompt": "close-up of a single warm golden berry tart glistening with blackberries and raspberries on a wooden plate atop a mossy forest stump, golden sunbeams and soft dust motes, shallow background of green maple leaves, whimsical 2D children's picture-book illustration, soft gouache and colored-pencil texture, rounded friendly shapes, warm expressive lighting, clean composition, 16:9 widescreen"
+  },
+  {
+    "id": "shot_04",
+    "duration_sec": 15,
+    "motion": "pan_left",
+    "characters": ["Pip"],
+    "narration_ref": "PIP: I ran the fastest to the picnic!",
+    "sfx": [],
+    "prompt": "cute 2D storybook cartoon red fox cub named Pip, bright orange fur, cream chest, small teal knit scarf, round brown eyes, warm smile, wearing no hat, proudly holding his empty wicker berry basket beside a sparkling pebble creek, ears perked, tail wagging, whimsical 2D children's picture-book illustration, soft gouache and colored-pencil texture, rounded friendly shapes, warm expressive lighting, clean composition, 16:9 widescreen"
+  },
+  {
+    "id": "shot_05",
+    "duration_sec": 12,
+    "motion": "zoom_out",
+    "characters": ["Bramble"],
+    "narration_ref": "BRAMBLE: You really did run fast, Pip.",
+    "sfx": [],
+    "prompt": "cute 2D storybook cartoon little barn owl named Bramble, soft cream and warm tan feathers, tiny round wooden glasses, mossy green bow tie, gentle expression, chuckling softly while fanning one wing and holding a warm ceramic cup of honey tea, sunlit maple tree background, whimsical 2D children's picture-book illustration, soft gouache and colored-pencil texture, rounded friendly shapes, warm expressive lighting, clean composition, 16:9 widescreen"
+  },
+  {
+    "id": "shot_06",
+    "duration_sec": 15,
+    "motion": "zoom_in",
+    "characters": ["Pip"],
+    "narration_ref": "Pip's tail wagged fast. So he decided to try a sneaky little plan.",
+    "sfx": ["soft tiptoe footsteps"],
+    "prompt": "cute 2D storybook cartoon red fox cub named Pip, bright orange fur, cream chest, small teal knit scarf, round brown eyes, warm smile, wearing no hat, mischievous playful grin peeking sideways toward the mossy stump, paw raised cheekily, golden forest dappled light, whimsical 2D children's picture-book illustration, soft gouache and colored-pencil texture, rounded friendly shapes, warm expressive lighting, clean composition, 16:9 widescreen"
+  },
+  {
+    "id": "shot_07",
+    "duration_sec": 14,
+    "motion": "pan_right",
+    "characters": ["Pip", "Bramble"],
+    "narration_ref": "PIP: Look, Bramble! Is that a giant blue butterfly?",
+    "sfx": [],
+    "prompt": "cute 2D storybook cartoon red fox cub named Pip, bright orange fur, cream chest, small teal knit scarf, round brown eyes, warm smile, wearing no hat, pointing eagerly up toward a tall maple tree while cute 2D storybook cartoon little barn owl named Bramble, soft cream and warm tan feathers, tiny round wooden glasses, mossy green bow tie, gentle expression, turns curiously adjusting his round glasses, whimsical 2D children's picture-book illustration, soft gouache and colored-pencil texture, rounded friendly shapes, warm expressive lighting, clean composition, 16:9 widescreen"
+  },
+  {
+    "id": "shot_08",
+    "duration_sec": 13,
+    "motion": "pan_left",
+    "characters": ["Pip"],
+    "narration_ref": "Whoosh! Pip scooped up the wooden plate and hopped sideways.",
+    "sfx": ["funny whoosh"],
+    "prompt": "cute 2D storybook cartoon red fox cub named Pip, bright orange fur, cream chest, small teal knit scarf, round brown eyes, warm smile, wearing no hat, hopping sideways with a wooden plate holding a golden berry tart, teal scarf fluttering in motion, warm forest clearing, whimsical 2D children's picture-book illustration, soft gouache and colored-pencil texture, rounded friendly shapes, warm expressive lighting, clean composition, 16:9 widescreen"
+  },
+  {
+    "id": "shot_09",
+    "duration_sec": 12,
+    "motion": "zoom_in",
+    "characters": ["Pip"],
+    "narration_ref": "Oops! Pip tripped over his own fuzzy tail. The berry tart popped into the air!",
+    "sfx": ["gentle boing"],
+    "prompt": "funny gentle action shot of cute 2D storybook cartoon red fox cub named Pip, bright orange fur, cream chest, small teal knit scarf, round brown eyes, warm smile, wearing no hat, surprised expression tripping softly over his fluffy tail as a golden berry tart arcs high through golden sunbeams, whimsical 2D children's picture-book illustration, soft gouache and colored-pencil texture, rounded friendly shapes, warm expressive lighting, clean composition, 16:9 widescreen"
+  },
+  {
+    "id": "shot_10",
+    "duration_sec": 14,
+    "motion": "zoom_out",
+    "characters": ["Bramble"],
+    "narration_ref": "Plop! The plate landed safely in Bramble's soft wings.",
+    "sfx": [],
+    "prompt": "cute 2D storybook cartoon little barn owl named Bramble, soft cream and warm tan feathers, tiny round wooden glasses, mossy green bow tie, gentle expression, happily catching a wooden plate with an intact golden berry tart in his outstretched soft wings, relieved gentle smile, sunny forest meadow, whimsical 2D children's picture-book illustration, soft gouache and colored-pencil texture, rounded friendly shapes, warm expressive lighting, clean composition, 16:9 widescreen"
+  },
+  {
+    "id": "shot_11",
+    "duration_sec": 15,
+    "motion": "zoom_in",
+    "characters": ["Pip"],
+    "narration_ref": "Pip hung his ears low. Sorry, Bramble.",
+    "sfx": [],
+    "prompt": "cute 2D storybook cartoon red fox cub named Pip, bright orange fur, cream chest, small teal knit scarf, round brown eyes, warm smile, wearing no hat, shy apologetic expression with ears slightly lowered sitting on mossy ground holding his scarf edge, soft warm lighting, whimsical 2D children's picture-book illustration, soft gouache and colored-pencil texture, rounded friendly shapes, warm expressive lighting, clean composition, 16:9 widescreen"
+  },
+  {
+    "id": "shot_12",
+    "duration_sec": 16,
+    "motion": "pan_right",
+    "characters": ["Pip", "Bramble"],
+    "narration_ref": "BRAMBLE: If two friends split the tart right down the middle, who smiles?",
+    "sfx": [],
+    "prompt": "cute 2D storybook cartoon little barn owl named Bramble, soft cream and warm tan feathers, tiny round wooden glasses, mossy green bow tie, gentle expression, sitting kindly across the mossy stump from cute 2D storybook cartoon red fox cub named Pip, bright orange fur, cream chest, small teal knit scarf, round brown eyes, warm smile, wearing no hat, warm berry tart between them, thoughtful hopeful moment, whimsical 2D children's picture-book illustration, soft gouache and colored-pencil texture, rounded friendly shapes, warm expressive lighting, clean composition, 16:9 widescreen"
+  },
+  {
+    "id": "shot_13",
+    "duration_sec": 15,
+    "motion": "zoom_in",
+    "characters": ["Pip", "Bramble"],
+    "narration_ref": "Pip carefully broke the warm berry tart into two neat, equal halves.",
+    "sfx": ["gentle chime"],
+    "prompt": "close joyful shot of cute 2D storybook cartoon red fox cub named Pip, bright orange fur, cream chest, small teal knit scarf, round brown eyes, warm smile, wearing no hat, smiling warmly as he hands half of a golden berry tart topped with a heart-shaped blackberry to cute 2D storybook cartoon little barn owl named Bramble, soft cream and warm tan feathers, tiny round wooden glasses, mossy green bow tie, gentle expression, whimsical 2D children's picture-book illustration, soft gouache and colored-pencil texture, rounded friendly shapes, warm expressive lighting, clean composition, 16:9 widescreen"
+  },
+  {
+    "id": "shot_14",
+    "duration_sec": 14,
+    "motion": "zoom_out",
+    "characters": ["Pip", "Bramble"],
+    "narration_ref": "One, two, three—clink!",
+    "sfx": ["soft clink"],
+    "prompt": "cute 2D storybook cartoon red fox cub named Pip, bright orange fur, cream chest, small teal knit scarf, round brown eyes, warm smile, wearing no hat, and cute 2D storybook cartoon little barn owl named Bramble, soft cream and warm tan feathers, tiny round wooden glasses, mossy green bow tie, gentle expression, happily clinking their two halves of berry tart together while giggling, sparkles of golden sunshine, whimsical 2D children's picture-book illustration, soft gouache and colored-pencil texture, rounded friendly shapes, warm expressive lighting, clean composition, 16:9 widescreen"
+  },
+  {
+    "id": "shot_15",
+    "duration_sec": 15,
+    "motion": "pan_left",
+    "characters": ["Pip", "Bramble"],
+    "narration_ref": "The golden afternoon glowed across Whispering Maple Woods.",
+    "sfx": [],
+    "prompt": "warm late-afternoon golden-hour scene in Whispering Maple Woods, cute 2D storybook cartoon red fox cub named Pip, bright orange fur, cream chest, small teal knit scarf, round brown eyes, warm smile, wearing no hat, and cute 2D storybook cartoon little barn owl named Bramble, soft cream and warm tan feathers, tiny round wooden glasses, mossy green bow tie, gentle expression, leaning peacefully together against a big maple tree beside an empty picnic plate and teacups, whimsical 2D children's picture-book illustration, soft gouache and colored-pencil texture, rounded friendly shapes, warm expressive lighting, clean composition, 16:9 widescreen"
+  },
+  {
+    "id": "shot_16",
+    "duration_sec": 12,
+    "motion": "gentle_drift",
+    "characters": ["Pip", "Bramble"],
+    "narration_ref": "HANDOFF: Next time, someone borrows Bramble's glowing lantern!",
+    "sfx": ["gentle owl hoot"],
+    "prompt": "early twilight edge of Whispering Maple Woods, cute 2D storybook cartoon red fox cub named Pip, bright orange fur, cream chest, small teal knit scarf, round brown eyes, warm smile, wearing no hat, waving goodbye with his tiny brass compass beside cute 2D storybook cartoon little barn owl named Bramble, soft cream and warm tan feathers, tiny round wooden glasses, mossy green bow tie, gentle expression, a mysterious trail of tiny glowing footprints winding into the woods behind them, whimsical 2D children's picture-book illustration, soft gouache and colored-pencil texture, rounded friendly shapes, warm expressive lighting, clean composition, 16:9 widescreen"
+  }
+]

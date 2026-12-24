@@ -1,0 +1,10 @@
+{
+  "mode": "dry-run",
+  "status": "dry-run-ok",
+  "privacyStatus": "unlisted",
+  "selfDeclaredMadeForKids": true,
+  "title": "Pip and the Last Berry Tart | A Sharing Story for Kids",
+  "video_file_exists": false,
+  "oauth_client_secrets_exists": false,
+  "note": "Configure YouTube Data API v3 OAuth in client_secret.json to execute live unlisted uploads."
+}

@@ -1,0 +1,6 @@
+SHOT: shot_03
+DURATION: 14s
+MOTION: zoom_in
+
+PROMPT:
+close-up of a single warm golden berry tart glistening with blackberries and raspberries on a wooden plate atop a mossy forest stump, golden sunbeams and soft dust motes, shallow background of green maple leaves, whimsical 2D children's picture-book illustration, soft gouache and colored-pencil texture, rounded friendly shapes, warm expressive lighting, clean composition, 16:9 widescreen

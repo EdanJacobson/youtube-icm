@@ -1,0 +1,6 @@
+SHOT: shot_09
+DURATION: 12s
+MOTION: zoom_in
+
+PROMPT:
+funny gentle action shot of cute 2D storybook cartoon red fox cub named Pip, bright orange fur, cream chest, small teal knit scarf, round brown eyes, warm smile, wearing no hat, surprised expression tripping softly over his fluffy tail as a golden berry tart arcs high through golden sunbeams, whimsical 2D children's picture-book illustration, soft gouache and colored-pencil texture, rounded friendly shapes, warm expressive lighting, clean composition, 16:9 widescreen

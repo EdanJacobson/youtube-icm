@@ -1,0 +1,119 @@
+{
+  "provider": "aihorde",
+  "resolution": "1920x1080",
+  "shot_count": 16,
+  "shots": [
+    {
+      "id": "shot_01",
+      "file": "shot_01.png",
+      "duration_sec": 12,
+      "motion": "zoom_in",
+      "status": "image-generator"
+    },
+    {
+      "id": "shot_02",
+      "file": "shot_02.png",
+      "duration_sec": 15,
+      "motion": "pan_right",
+      "status": "image-generator"
+    },
+    {
+      "id": "shot_03",
+      "file": "shot_03.png",
+      "duration_sec": 14,
+      "motion": "zoom_in",
+      "status": "fallback-card"
+    },
+    {
+      "id": "shot_04",
+      "file": "shot_04.png",
+      "duration_sec": 15,
+      "motion": "pan_left",
+      "status": "fallback-card"
+    },
+    {
+      "id": "shot_05",
+      "file": "shot_05.png",
+      "duration_sec": 12,
+      "motion": "zoom_out",
+      "status": "image-generator"
+    },
+    {
+      "id": "shot_06",
+      "file": "shot_06.png",
+      "duration_sec": 15,
+      "motion": "zoom_in",
+      "status": "image-generator"
+    },
+    {
+      "id": "shot_07",
+      "file": "shot_07.png",
+      "duration_sec": 14,
+      "motion": "pan_right",
+      "status": "fallback-card"
+    },
+    {
+      "id": "shot_08",
+      "file": "shot_08.png",
+      "duration_sec": 13,
+      "motion": "pan_left",
+      "status": "fallback-card"
+    },
+    {
+      "id": "shot_09",
+      "file": "shot_09.png",
+      "duration_sec": 12,
+      "motion": "zoom_in",
+      "status": "image-generator"
+    },
+    {
+      "id": "shot_10",
+      "file": "shot_10.png",
+      "duration_sec": 14,
+      "motion": "zoom_out",
+      "status": "image-generator"
+    },
+    {
+      "id": "shot_11",
+      "file": "shot_11.png",
+      "duration_sec": 15,
+      "motion": "zoom_in",
+      "status": "pollinations"
+    },
+    {
+      "id": "shot_12",
+      "file": "shot_12.png",
+      "duration_sec": 16,
+      "motion": "pan_right",
+      "status": "fallback-card"
+    },
+    {
+      "id": "shot_13",
+      "file": "shot_13.png",
+      "duration_sec": 15,
+      "motion": "zoom_in",
+      "status": "fallback-card"
+    },
+    {
+      "id": "shot_14",
+      "file": "shot_14.png",
+      "duration_sec": 14,
+      "motion": "zoom_out",
+      "status": "fallback-card"
+    },
+    {
+      "id": "shot_15",
+      "file": "shot_15.png",
+      "duration_sec": 15,
+      "motion": "pan_left",
+      "status": "fallback-card"
+    },
+    {
+      "id": "shot_16",
+      "file": "shot_16.png",
+      "duration_sec": 12,
+      "motion": "gentle_drift",
+      "status": "fallback-card"
+    }
+  ]
+}

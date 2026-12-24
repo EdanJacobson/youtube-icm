@@ -1,0 +1,6 @@
+SHOT: shot_16
+DURATION: 12s
+MOTION: gentle_drift
+
+PROMPT:
+early twilight edge of Whispering Maple Woods, cute 2D storybook cartoon red fox cub named Pip, bright orange fur, cream chest, small teal knit scarf, round brown eyes, warm smile, wearing no hat, waving goodbye with his tiny brass compass beside cute 2D storybook cartoon little barn owl named Bramble, soft cream and warm tan feathers, tiny round wooden glasses, mossy green bow tie, gentle expression, a mysterious trail of tiny glowing footprints winding into the woods behind them, whimsical 2D children's picture-book illustration, soft gouache and colored-pencil texture, rounded friendly shapes, warm expressive lighting, clean composition, 16:9 widescreen

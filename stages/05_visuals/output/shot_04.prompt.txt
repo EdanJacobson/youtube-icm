@@ -1,0 +1,6 @@
+SHOT: shot_04
+DURATION: 15s
+MOTION: pan_left
+
+PROMPT:
+cute 2D storybook cartoon red fox cub named Pip, bright orange fur, cream chest, small teal knit scarf, round brown eyes, warm smile, wearing no hat, proudly holding his empty wicker berry basket beside a sparkling pebble creek, ears perked, tail wagging, whimsical 2D children's picture-book illustration, soft gouache and colored-pencil texture, rounded friendly shapes, warm expressive lighting, clean composition, 16:9 widescreen

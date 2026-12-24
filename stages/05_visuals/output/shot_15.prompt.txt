@@ -1,0 +1,6 @@
+SHOT: shot_15
+DURATION: 15s
+MOTION: pan_left
+
+PROMPT:
+warm late-afternoon golden-hour scene in Whispering Maple Woods, cute 2D storybook cartoon red fox cub named Pip, bright orange fur, cream chest, small teal knit scarf, round brown eyes, warm smile, wearing no hat, and cute 2D storybook cartoon little barn owl named Bramble, soft cream and warm tan feathers, tiny round wooden glasses, mossy green bow tie, gentle expression, leaning peacefully together against a big maple tree beside an empty picnic plate and teacups, whimsical 2D children's picture-book illustration, soft gouache and colored-pencil texture, rounded friendly shapes, warm expressive lighting, clean composition, 16:9 widescreen

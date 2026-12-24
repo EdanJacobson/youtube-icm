@@ -1,0 +1,13 @@
+# Local secrets & OAuth tokens (never commit)
+.env
+client_secret.json
+token.json
+token.pickle
+
+# Generated media outputs (large binaries)
+stages/04_audio/output/vo_segments/
+stages/04_audio/output/*.mp3
+stages/05_visuals/output/*.png
+stages/06_assembly/output/*.mp4
+__pycache__/
+*.pyc

@@ -1,0 +1,12 @@
+{
+  "mode": "rendered",
+  "ffmpeg_available": true,
+  "resolution": "1920x1080",
+  "codec": "libx264 / aac (-14 LUFS)",
+  "duration_sec": 245.21,
+  "shot_count": 16,
+  "audio_mode": "edge-tts",
+  "visuals_provider": "mixed (image-generator + pollinations + fallback-card)",
+  "target_file": "episode.mp4",
+  "size_bytes": 26072387
+}

@@ -1,0 +1,6 @@
+SHOT: shot_10
+DURATION: 14s
+MOTION: zoom_out
+
+PROMPT:
+cute 2D storybook cartoon little barn owl named Bramble, soft cream and warm tan feathers, tiny round wooden glasses, mossy green bow tie, gentle expression, happily catching a wooden plate with an intact golden berry tart in his outstretched soft wings, relieved gentle smile, sunny forest meadow, whimsical 2D children's picture-book illustration, soft gouache and colored-pencil texture, rounded friendly shapes, warm expressive lighting, clean composition, 16:9 widescreen

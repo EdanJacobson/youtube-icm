@@ -1,0 +1,315 @@
+{
+  "mode": "edge-tts",
+  "provider": "edge-tts (free tier)",
+  "segment_count": 34,
+  "total_duration_sec": 245.21,
+  "vo_full": "vo_full.mp3",
+  "segments": [
+    {
+      "id": "vo_001",
+      "speaker": "NARRATOR",
+      "text": "One warm berry tart. Two hungry friends. And zero seconds to wait!",
+      "voice": "en-US-AriaNeural",
+      "est_duration_sec": 5.45,
+      "duration_sec": 5.45,
+      "file": "vo_segments/vo_001.mp3"
+    },
+    {
+      "id": "vo_002",
+      "speaker": "PIP",
+      "text": "Oh! That last golden tart has my name on it!",
+      "voice": "en-US-AnaNeural",
+      "est_duration_sec": 4.55,
+      "duration_sec": 4.55,
+      "file": "vo_segments/vo_002.mp3"
+    },
+    {
+      "id": "vo_003",
+      "speaker": "BRAMBLE",
+      "text": "Hold on, Pip\u2014it actually smells like both of our tummies are calling for it.",
+      "voice": "en-US-ChristopherNeural",
+      "est_duration_sec": 6.82,
+      "duration_sec": 6.82,
+      "file": "vo_segments/vo_003.mp3"
+    },
+    {
+      "id": "vo_004",
+      "speaker": "NARRATOR",
+      "text": "It was sunny picnic day in Whispering Maple Woods. Pip the little red fox had set out his teal scarf on the soft green moss. Bramble the little barn owl had brought sweet honey tea from the treehouse.",
+      "voice": "en-US-AriaNeural",
+      "est_duration_sec": 17.27,
+      "duration_sec": 17.27,
+      "file": "vo_segments/vo_004.mp3"
+    },
+    {
+      "id": "vo_005",
+      "speaker": "NARRATOR",
+      "text": "Together they had already gobbled up five berry tarts\u2014one, two, three, four, five! Now, sitting shiny and warm right in the middle of the mossy stump, was the very last tart.",
+      "voice": "en-US-AriaNeural",
+      "est_duration_sec": 14.55,
+      "duration_sec": 14.55,
+      "file": "vo_segments/vo_005.mp3"
+    },
+    {
+      "id": "vo_006",
+      "speaker": "PIP",
+      "text": "I ran the fastest to the picnic! I even carried the heavy berry basket all the way past the pebble creek.",
+      "voice": "en-US-AnaNeural",
+      "est_duration_sec": 9.55,
+      "duration_sec": 9.55,
+      "file": "vo_segments/vo_006.mp3"
+    },
+    {
+      "id": "vo_007",
+      "speaker": "BRAMBLE",
+      "text": "You really did run fast, Pip. My feathers are still catching up!",
+      "voice": "en-US-ChristopherNeural",
+      "est_duration_sec": 5.45,
+      "duration_sec": 5.45,
+      "file": "vo_segments/vo_007.mp3"
+    },
+    {
+      "id": "vo_008",
+      "speaker": "NARRATOR",
+      "text": "Pip's tail wagged fast. He wanted that warm, swirly berry crust all to himself. So he decided to try a sneaky little plan.",
+      "voice": "en-US-AriaNeural",
+      "est_duration_sec": 10.91,
+      "duration_sec": 10.91,
+      "file": "vo_segments/vo_008.mp3"
+    },
+    {
+      "id": "vo_009",
+      "speaker": "PIP",
+      "text": "Look, Bramble! Is that a giant blue butterfly over by the tall maple tree?",
+      "voice": "en-US-AnaNeural",
+      "est_duration_sec": 6.36,
+      "duration_sec": 6.36,
+      "file": "vo_segments/vo_009.mp3"
+    },
+    {
+      "id": "vo_010",
+      "speaker": "BRAMBLE",
+      "text": "Hmm? Oh, let me adjust my glasses. I do not see a butterfly.",
+      "voice": "en-US-ChristopherNeural",
+      "est_duration_sec": 5.91,
+      "duration_sec": 5.91,
+      "file": "vo_segments/vo_010.mp3"
+    },
+    {
+      "id": "vo_011",
+      "speaker": "NARRATOR",
+      "text": "Whoosh! While Bramble blinked, Pip scooped up the wooden plate and hopped sideways toward a flat rock.",
+      "voice": "en-US-AriaNeural",
+      "est_duration_sec": 7.73,
+      "duration_sec": 7.73,
+      "file": "vo_segments/vo_011.mp3"
+    },
+    {
+      "id": "vo_012",
+      "speaker": "PIP",
+      "text": "Got it! Now I just need one quiet bite\u2014",
+      "voice": "en-US-AnaNeural",
+      "est_duration_sec": 4.09,
+      "duration_sec": 4.09,
+      "file": "vo_segments/vo_012.mp3"
+    },
+    {
+      "id": "vo_013",
+      "speaker": "NARRATOR",
+      "text": "Oops! Pip tripped over his own fuzzy tail. The berry tart popped straight up into the warm golden air!",
+      "voice": "en-US-AriaNeural",
+      "est_duration_sec": 8.64,
+      "duration_sec": 8.64,
+      "file": "vo_segments/vo_013.mp3"
+    },
+    {
+      "id": "vo_014",
+      "speaker": "PIP",
+      "text": "Whoa! Catch it! Catch it!",
+      "voice": "en-US-AnaNeural",
+      "est_duration_sec": 2.27,
+      "duration_sec": 2.27,
+      "file": "vo_segments/vo_014.mp3"
+    },
+    {
+      "id": "vo_015",
+      "speaker": "NARRATOR",
+      "text": "Plop! The plate landed safely in Bramble's soft wings\u2014not a single crumb lost.",
+      "voice": "en-US-AriaNeural",
+      "est_duration_sec": 6.82,
+      "duration_sec": 6.82,
+      "file": "vo_segments/vo_015.mp3"
+    },
+    {
+      "id": "vo_016",
+      "speaker": "BRAMBLE",
+      "text": "Oh my! That berry tart almost became a flying saucer.",
+      "voice": "en-US-ChristopherNeural",
+      "est_duration_sec": 4.55,
+      "duration_sec": 4.55,
+      "file": "vo_segments/vo_016.mp3"
+    },
+    {
+      "id": "vo_017",
+      "speaker": "NARRATOR",
+      "text": "Pip hung his ears low. His cheeks felt warm, like toasted acorns.",
+      "voice": "en-US-AriaNeural",
+      "est_duration_sec": 5.45,
+      "duration_sec": 5.45,
+      "file": "vo_segments/vo_017.mp3"
+    },
+    {
+      "id": "vo_018",
+      "speaker": "PIP",
+      "text": "Sorry, Bramble. I didn't want to trick you. I just really, really loved those berry tarts.",
+      "voice": "en-US-AnaNeural",
+      "est_duration_sec": 7.73,
+      "duration_sec": 7.73,
+      "file": "vo_segments/vo_018.mp3"
+    },
+    {
+      "id": "vo_019",
+      "speaker": "BRAMBLE",
+      "text": "I know, Pip. I love them too. Let me ask you a tiny owl question.",
+      "voice": "en-US-ChristopherNeural",
+      "est_duration_sec": 6.82,
+      "duration_sec": 6.82,
+      "file": "vo_segments/vo_019.mp3"
+    },
+    {
+      "id": "vo_020",
+      "speaker": "NARRATOR",
+      "text": "Bramble gently set the warm tart back on the mossy stump.",
+      "voice": "en-US-AriaNeural",
+      "est_duration_sec": 5.0,
+      "duration_sec": 5.0,
+      "file": "vo_segments/vo_020.mp3"
+    },
+    {
+      "id": "vo_021",
+      "speaker": "BRAMBLE",
+      "text": "If one fox eats the whole tart alone, who smiles?",
+      "voice": "en-US-ChristopherNeural",
+      "est_duration_sec": 4.55,
+      "duration_sec": 4.55,
+      "file": "vo_segments/vo_021.mp3"
+    },
+    {
+      "id": "vo_022",
+      "speaker": "PIP",
+      "text": "Just... one fox.",
+      "voice": "en-US-AnaNeural",
+      "est_duration_sec": 1.36,
+      "duration_sec": 1.36,
+      "file": "vo_segments/vo_022.mp3"
+    },
+    {
+      "id": "vo_023",
+      "speaker": "BRAMBLE",
+      "text": "And if two friends split the tart right down the middle, who smiles?",
+      "voice": "en-US-ChristopherNeural",
+      "est_duration_sec": 5.91,
+      "duration_sec": 5.91,
+      "file": "vo_segments/vo_023.mp3"
+    },
+    {
+      "id": "vo_024",
+      "speaker": "NARRATOR",
+      "text": "Pip's ears perked up. He looked at the shiny golden crust. He looked at his best friend Bramble, waiting patiently with a warm cup of honey tea.",
+      "voice": "en-US-AriaNeural",
+      "est_duration_sec": 12.73,
+      "duration_sec": 12.73,
+      "file": "vo_segments/vo_024.mp3"
+    },
+    {
+      "id": "vo_025",
+      "speaker": "PIP",
+      "text": "Two friends! And maybe it tastes even sweeter with tea.",
+      "voice": "en-US-AnaNeural",
+      "est_duration_sec": 4.55,
+      "duration_sec": 4.55,
+      "file": "vo_segments/vo_025.mp3"
+    },
+    {
+      "id": "vo_026",
+      "speaker": "NARRATOR",
+      "text": "Pip carefully broke the warm berry tart into two neat, equal halves. He gave the biggest berry piece to Bramble\u2014and kept the other half for himself.",
+      "voice": "en-US-AriaNeural",
+      "est_duration_sec": 12.27,
+      "duration_sec": 12.27,
+      "file": "vo_segments/vo_026.mp3"
+    },
+    {
+      "id": "vo_027",
+      "speaker": "BRAMBLE",
+      "text": "Thank you, Pip! Look, there is a heart-shaped blackberry right on top.",
+      "voice": "en-US-ChristopherNeural",
+      "est_duration_sec": 5.91,
+      "duration_sec": 5.91,
+      "file": "vo_segments/vo_027.mp3"
+    },
+    {
+      "id": "vo_028",
+      "speaker": "PIP",
+      "text": "Ready to clink tarts?",
+      "voice": "en-US-AnaNeural",
+      "est_duration_sec": 1.82,
+      "duration_sec": 1.82,
+      "file": "vo_segments/vo_028.mp3"
+    },
+    {
+      "id": "vo_029",
+      "speaker": "BRAMBLE",
+      "text": "One, two, three\u2014clink!",
+      "voice": "en-US-ChristopherNeural",
+      "est_duration_sec": 1.82,
+      "duration_sec": 1.82,
+      "file": "vo_segments/vo_029.mp3"
+    },
+    {
+      "id": "vo_030",
+      "speaker": "NARRATOR",
+      "text": "Crunch! The golden crust cracked softly. Sweet berry jam made both friends giggle until Pip's teal scarf bounced.",
+      "voice": "en-US-AriaNeural",
+      "est_duration_sec": 8.64,
+      "duration_sec": 8.64,
+      "file": "vo_segments/vo_030.mp3"
+    },
+    {
+      "id": "vo_031",
+      "speaker": "PIP",
+      "text": "Wait a second... this half tastes twice as yummy as a whole tart by myself!",
+      "voice": "en-US-AnaNeural",
+      "est_duration_sec": 6.82,
+      "duration_sec": 6.82,
+      "file": "vo_segments/vo_031.mp3"
+    },
+    {
+      "id": "vo_032",
+      "speaker": "BRAMBLE",
+      "text": "That is the magic of a shared picnic, little fox.",
+      "voice": "en-US-ChristopherNeural",
+      "est_duration_sec": 4.55,
+      "duration_sec": 4.55,
+      "file": "vo_segments/vo_032.mp3"
+    },
+    {
+      "id": "vo_033",
+      "speaker": "NARRATOR",
+      "text": "The golden afternoon glowed across Whispering Maple Woods. The empty plate sparkled in the sunshine, and both friends leaned back happily against the warm maple tree.",
+      "voice": "en-US-AriaNeural",
+      "est_duration_sec": 11.82,
+      "duration_sec": 11.82,
+      "file": "vo_segments/vo_033.mp3"
+    },
+    {
+      "id": "vo_034",
+      "speaker": "NARRATOR",
+      "text": "Next time in Whispering Maple Woods, someone borrows Bramble's glowing lantern\u2014can you help Pip follow the mystery footprints? See you on the mossy trail!",
+      "voice": "en-US-AriaNeural",
+      "est_duration_sec": 11.82,
+      "duration_sec": 11.82,
+      "file": "vo_segments/vo_034.mp3"
+    }
+  ]
+}
